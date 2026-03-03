@@ -1,18 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <head>
     <title>Nouman Ali Khan</title>
+    <style>
+        .submit{
+            background-color: rgb(22, 22, 145);
+            color: whitesmoke;
+            height: 30px;
+            width: 70px;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-left: -10px;
+        }
+        .submit:hover,
+        .reset:hover {
+        background-color: rgb(10, 10, 100);
+}
+
+        .reset {
+            
+            background-color: rgb(22, 22, 145);
+            color: whitesmoke;
+            height: 30px;
+            width: 70px;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        #font_heading {
+            color:rgb(16, 55, 87);
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        /*div > p {
+            color: rgb(50, 50, 50);
+            font-weight:800;
+            font-family:'Times New Roman', Times, serif;
+        }*/
+
+        div p {
+            color: rgb(50, 50, 50);
+            font-weight:800;
+            font-family:'Times New Roman', Times, serif;
+        }
+
+        a:visited{
+            color: rgb(18, 18, 46);
+        }
+        a:link{
+            color: rgb(32, 106, 192);
+        }
+
+        a:active{
+            background-color: whitesmoke;
+        }
+        
+    </style>
 
 
 </head>
 
 <body>
     <header>
-        <div>
+        <div id="font_heading">
             <h1 align="center">Autobiography of Nouman Ali Khan </h1>
             <hr>
-            <p align="center">Nouman Ali Khan is a prominent American Muslim speaker, Arabic linguist, and
+            <p align="center" >Nouman Ali Khan is a prominent American Muslim speaker, Arabic linguist, and
                 educator<br>best known for
                 making
                 the Qur’an accessible to English-speaking audiences through clear language, structure, and real-life
@@ -43,9 +103,9 @@
 
     </header>
     <main>
-        <div align="center">
+        <div align="center" id="font_heading">
             <h2>Early life & background</h2>
-
+            <p>
             Nouman Ali Khan was born in 1978 in Berlin, Germany, to Pakistani parents. Because his
             father worked with the
             Pakistani government,<br>Nouman spent much of his childhood moving between countries, including Saudi
@@ -53,14 +113,15 @@
             Pakistan.
             He grew up speaking Urdu and English,<br>and initially had little interest in Arabic or religious
             studies.
+            </p>
         </div>
         <hr>
 
 
 
-        <div align="center">
+        <div align="center"id = "font_heading">
             <h2>Education & turning point</h2>
-            While studying computer science in the United States, he developed a growing interest in
+            <p>While studying computer science in the United States, he developed a growing interest in
             understanding the Qur’an
             more deeply. <br>This led him to formally study Classical Arabic under qualified scholars, with a strong
             focus
@@ -72,7 +133,7 @@
                             <li>Arabic grammar (nahw & sarf)</li>
                             <li>Qur’anic rhetoric and linguistics</li>
                             <li>Classical tafsir (Qur’anic interpretation)</li>
-                        </ul>
+                        </ul></p>
                 </tr>
                 </td>
             </table>
@@ -196,7 +257,7 @@
 
     </main>
     <footer>
-        <div align="center">
+        <div align="center" id="font_heading">
             <table cellpadding="10">
                 <tr>
                     <td>
@@ -218,87 +279,76 @@
             <p>All rights are reserved</p>
         </div>
 
-        <div align = "center">
-                <table cellpadding = "10">
-                    <form action = "/submit.php">
-                <tr>
-                    <td>
-                    <div>    
-                        <label for = "name">Name</label>
-                        <input id = "name" type="text" placeholder="Enter Your Name" required>
-                    </div>    
-                    </td>
-                    <td>
-                        <div>
-                            <label for = "phone">Phone</label>
-                            <input id = "phone" type = "tel" placeholder="Enter Your Phone" required>
-                        </div>
-                    </td>
-                    <td>
-                        <div>
-                            <label for = "email">Email</label>
-                            <input id = "email" type = "email" placeholder="Enter Your Email" required>
-                        </div>
-                    </td>  
-                    <td>
-                        <label for "gender">Gender</label>
-                        <select id = "gender" required>
-                            <option value="" disabled selected>Select your Gender</option>
-                            <option value = "Male">Male</option>
-                            <option value = "Female">Female</option> 
-                        </select>           
-                    </td>    
-            </tr>
-            <tr>
-                <td>
-                    <div>
-                        <p>Rate your Experience</p>
-                        <input id = "Bad" type="radio" name="subscription" value="Bad">
-                        <label for = "Bad">Bad</label>    
-                        
-                        <input id = "Average" type = "radio" name = "subscription" value="Average">
-                        <label for = "Average">Average</label>
+        <div align="center">
+            <table cellpadding="10">
+                <form action="/submit.php">
+                    <tr>
+                        <td>
+                            <div>
+                                <label for="name">Name</label>
+                                <input id="name" type="text" placeholder="Enter Your Name" required>
+                            </div>
+                        </td>
+                        <td>
+                            <div>
+                                <label for="phone">Phone</label>
+                                <input id="phone" type="tel" placeholder="Enter Your Phone" required>
+                            </div>
+                        </td>
+                        <td>
+                            <div>
+                                <label for="email">Email</label>
+                                <input id="email" type="email" placeholder="Enter Your Email" required>
+                            </div>
+                        </td>
+                        <td>
+                            <label for "gender">Gender</label>
+                            <select id="gender" required>
+                                <option value="" disabled selected>Select your Gender</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div>
+                                <p>Rate your Experience</p>
+                                <input id="Bad" type="radio" name="subscription" value="Bad">
+                                <label for="Bad">Bad</label>
 
-                        <input id = "Good" type = "radio" name = "subscription" value="Good">
-                        <label for = "Good">Good</label>
-                     </div>
-                 <td>
-                    <div>
-                        <input id = "terms" type="checkbox" value="terms">
-                        <label for = "terms">I agree all the Conditions</label>
-                    </div>
-                 </td>    
-                <td>
-                        <div>
-                            <label for = "feedback">Feedback</label>
-                            <textarea id ="feedback" placeholder="Enter your Feedback" rows="4" required></textarea>  
-                        </div>
-                    
-                     </td>   
-                     <td>
-                        <style>
-                            button{
-                                background-color: rgb(22, 22, 145);
-                                color: whitesmoke;
-                                height: 30px;
-                                width: 70px;
-                                border: none;
-                                border-radius: 15px;
-                                cursor: pointer;
-                                font-weight: bold;
-                                margin-left: -10px;
-                            }
-                        </style>
-                        <div>
-                            <button type = "submit">Submit</button> 
-                        </div>
+                                <input id="Average" type="radio" name="subscription" value="Average">
+                                <label for="Average">Average</label>
+
+                                <input id="Good" type="radio" name="subscription" value="Good">
+                                <label for="Good">Good</label>
+                            </div>
+                        <td>
+                            <div>
+                                <input id="terms" type="checkbox" value="terms">
+                                <label for="terms">I agree all the Conditions</label>
+                            </div>
+                        </td>
+                        <td>
+                            <div>
+                                <label for="feedback">Feedback</label>
+                                <textarea id="feedback" placeholder="Enter your Feedback" rows="4" required></textarea>
+                            </div>
+
+                        </td>
+                        <td>
+
+                            <div>
+                                <button type="submit" class="submit">Submit</button>
+                                <button type = "reset" class="reset">Reset</button>
+                            </div>
                         </td>
                         </td>
-                        </tr>
-                        </form>
-                        </table>
-                        </div>
-                            
+                    </tr>
+                </form>
+            </table>
+        </div>
+
 
 
     </footer>
